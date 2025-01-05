@@ -1,0 +1,7 @@
+2025-01-04T00:34:18.876Z [error]: Login service failed : select * from `members` where `email` = 'sne12@gmail.com' limit 1 - Table 'ecomm.members' doesn't exist
+2025-01-05T08:05:00.189Z [error]: Login service failed : select * from `members` where `email` = 'aditi13@gmail.com' limit 1 - Table 'ecomm.members' doesn't exist
+2025-01-05T08:34:44.562Z [error]: No user found with email: aditi13@gmail.com
+2025-01-05T08:34:56.358Z [error]: No user found with email: aditi13@gmail.com
+2025-01-05T08:35:06.021Z [error]: No user found with email: aditi13@gmail.com
+2025-01-05T08:35:32.610Z [error]: No user found with email: sneh12@gmail.com
+2025-01-05T08:38:17.778Z [error]: No user found with email: aditi13@gmail.com

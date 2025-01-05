@@ -1,0 +1,6 @@
+2025-01-03T17:26:16.630Z [error]: Error adding category: Access denied for user 'siddhesh'@'localhost' (using password: YES)
+2025-01-03T17:28:11.399Z [error]: Error adding category: Access denied for user 'siddhesh'@'localhost' (using password: YES)
+2025-01-05T08:05:02.179Z [error]: Error fetching category: select `id`, `name`, `created_at` from `categories` - Table 'ecomm.categories' doesn't exist
+2025-01-05T08:05:02.239Z [error]: Error fetching category: select `id`, `name`, `created_at` from `categories` - Table 'ecomm.categories' doesn't exist
+2025-01-05T08:05:02.403Z [error]: Error fetching category: select `id`, `name`, `created_at` from `categories` - Table 'ecomm.categories' doesn't exist
+2025-01-05T08:05:02.421Z [error]: Error fetching category: select `id`, `name`, `created_at` from `categories` - Table 'ecomm.categories' doesn't exist

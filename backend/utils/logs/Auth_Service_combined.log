@@ -1,0 +1,23 @@
+2025-01-04T00:30:33.904Z [info]: Sneha
+2025-01-04T00:30:34.639Z [info]: Registration_Error select * from `members` where `email` = 'sne123@gmail.com' limit 1 - Table 'ecomm.members' doesn't exist
+2025-01-04T00:34:18.876Z [error]: Login service failed : select * from `members` where `email` = 'sne12@gmail.com' limit 1 - Table 'ecomm.members' doesn't exist
+2025-01-04T17:44:35.762Z [info]: Aditi
+2025-01-04T17:44:36.149Z [info]: Registration_Error select * from `members` where `email` = 'aditi7@gmail.com' limit 1 - Table 'ecomm.members' doesn't exist
+2025-01-04T17:45:03.431Z [info]: Aditi
+2025-01-04T17:45:03.436Z [info]: Registration_Error select * from `members` where `email` = 'aditi7@gmail.com' limit 1 - Table 'ecomm.members' doesn't exist
+2025-01-04T17:58:02.679Z [info]: Aditi
+2025-01-04T17:58:03.001Z [info]: created : 
+2025-01-04T17:58:48.526Z [info]: Login successful for user: aditi13@gmail.com
+2025-01-04T18:02:47.105Z [info]: Login successful for user: aditi13@gmail.com
+2025-01-05T02:06:50.919Z [info]: Login successful for user: aditi13@gmail.com
+2025-01-05T08:05:00.189Z [error]: Login service failed : select * from `members` where `email` = 'aditi13@gmail.com' limit 1 - Table 'ecomm.members' doesn't exist
+2025-01-05T08:34:44.562Z [error]: No user found with email: aditi13@gmail.com
+2025-01-05T08:34:56.358Z [error]: No user found with email: aditi13@gmail.com
+2025-01-05T08:35:06.021Z [error]: No user found with email: aditi13@gmail.com
+2025-01-05T08:35:32.610Z [error]: No user found with email: sneh12@gmail.com
+2025-01-05T08:38:17.778Z [error]: No user found with email: aditi13@gmail.com
+2025-01-05T09:10:17.024Z [info]: Shreya
+2025-01-05T09:10:17.324Z [info]: created : 
+2025-01-05T09:11:46.301Z [info]: Login successful for user: shre12@gmail.com
+2025-01-05T10:18:59.645Z [info]: Login successful for user: shre12@gmail.com
+2025-01-05T10:41:17.357Z [info]: Login successful for user: shre12@gmail.com
