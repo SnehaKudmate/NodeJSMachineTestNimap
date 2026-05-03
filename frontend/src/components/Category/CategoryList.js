@@ -27,7 +27,7 @@ const CategoryList = ({ onCategoryChange }) => {
       setCategories([response.data, ...categories]); 
       onCategoryChange(); 
       setSelectedCategory(null); 
-      alert('Category added successfully');
+      alert('Category added: ');
     } catch (err) {
       setError('Failed to add category');
       console.error(err);
